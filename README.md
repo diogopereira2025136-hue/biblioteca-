@@ -7,9 +7,9 @@
 
 | Elemento | Responsabilidade | Ficheiros |
 |---|---|---|
-| _Nome 1_ | Listagem, pedidos à API, pesquisa e filtro | `pages/ListPage.tsx`, `components/SearchFilters.tsx`, `components/BookCard.tsx`, `utils.ts` |
-| _Nome 2_ | Ecrã de detalhe, rotas e navegação | `pages/DetailPage.tsx`, `App.tsx`, `main.tsx`, `components/Header.tsx`, `components/BookCover.tsx` |
-| _Nome 3_ | Lista de leitura e formulário | `pages/ReadingListPage.tsx`, `components/BookForm.tsx`, `components/ReadingListItem.tsx` |
+| Diogo Pereira | Listagem, pedidos à API, pesquisa e filtro | `pages/ListPage.tsx`, `components/SearchFilters.tsx`, `components/BookCard.tsx`, `utils.ts` |
+| Diogo Barbosa | Ecrã de detalhe, rotas e navegação | `pages/DetailPage.tsx`, `App.tsx`, `main.tsx`, `components/Header.tsx`, `components/BookCover.tsx` |
+| Tiago Peixoto | Lista de leitura e formulário | `pages/ReadingListPage.tsx`, `components/BookForm.tsx`, `components/ReadingListItem.tsx` |
 
 Partilhados: `types.ts`, `components/Button.tsx`, `components/StatusMessage.tsx`.
 
